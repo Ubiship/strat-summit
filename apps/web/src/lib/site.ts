@@ -6,7 +6,8 @@ export const site = {
     'Vancouver Island property management, vacation rental cleaning, caretaking, and renovation services.',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://strathconasummit.com',
   contactEmail: 'hello@strathconasummit.com',
-  phone: '(250) 000-0000',
+  phone: '778-762-3035',
+  phoneHref: 'tel:+17787623035',
   // Shown instead of a property's street address, which guests get after booking
   propertyArea: 'Mount Washington, Vancouver Island',
   logos: {

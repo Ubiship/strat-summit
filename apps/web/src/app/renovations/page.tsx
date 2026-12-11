@@ -1,5 +1,4 @@
 import { type Metadata } from 'next'
-import Image from 'next/image'
 
 import { Band } from '@/components/Band'
 import { Button } from '@/components/Button'
@@ -137,38 +136,7 @@ export default function Renovations() {
         </Container>
       </Band>
 
-      {/* 4. JOEL'S QUOTE */}
-      <Band>
-        <Container className="grid items-center gap-12 split:grid-cols-[0.8fr_1.2fr] split:gap-20">
-          <FadeIn className="relative aspect-4/5 overflow-hidden rounded-[2.75rem]">
-            <Image
-              src={site.images.joel}
-              alt="Joel, co-founder of Strathcona Summit Solutions"
-              fill
-              sizes="(min-width: 75rem) 27.25rem, (min-width: 56.25rem) 36vw, 100vw"
-              className="object-cover photo-grade"
-              style={{ objectPosition: 'center 30%' }}
-            />
-          </FadeIn>
-          <FadeIn>
-            <figure>
-              <blockquote className="type-display text-[clamp(2.25rem,4vw,3.5rem)] text-balance">
-                <p>
-                  <span aria-hidden="true">"</span>We would rather set
-                  expectations early than surprise you mid-project — clear scope
-                  up front keeps everyone aligned.
-                  <span aria-hidden="true">"</span>
-                </p>
-              </blockquote>
-              <figcaption className="mt-8 text-lg font-bold">
-                Joel, Co-founder
-              </figcaption>
-            </figure>
-          </FadeIn>
-        </Container>
-      </Band>
-
-      {/* 5. ENQUIRY SECTION */}
+      {/* 4. ENQUIRY SECTION */}
       <CtaPanel
         title="Planning a project for next season?"
         actions={
