@@ -34,7 +34,14 @@ function ContactDetails() {
           </div>
           <div>
             <dt className="font-bold text-warm-ink">Phone</dt>
-            <dd className="mt-1 text-warm-muted">{site.phone}</dd>
+            <dd className="mt-1">
+              <Link
+                href={site.phoneHref}
+                className="text-warm-muted underline decoration-sun decoration-2 underline-offset-4 hover:text-warm-ink"
+              >
+                {site.phone}
+              </Link>
+            </dd>
           </div>
         </dl>
       </div>

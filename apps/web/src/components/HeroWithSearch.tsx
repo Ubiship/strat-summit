@@ -39,7 +39,7 @@ export function HeroWithSearch() {
             className="mt-12"
             arrow
           >
-            Search availability on our booking portal
+            Search availability
           </Button>
         </FadeIn>
       </div>
