@@ -12,9 +12,10 @@ import { RootLayout } from '@/components/RootLayout'
 import { WhyBookDirect } from '@/components/WhyBookDirect'
 import { site } from '@/lib/site'
 
+// Link-preview text matches the hero (components/HeroWithSearch)
 const description =
-  'Book vacation rentals on Mount Washington directly with us. Best rates guaranteed, local hosts, and exceptional mountain experiences.'
-const previewTitle = `${site.shortName} - Mount Washington Vacation Rentals`
+  'Discover Mount Washington chalets and condos, thoughtfully prepared and hosted by a local team who know and love the mountain.'
+const previewTitle = 'Stay close to adventure. Settle into comfort.'
 
 export const metadata: Metadata = {
   description,
