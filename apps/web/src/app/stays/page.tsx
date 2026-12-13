@@ -14,12 +14,14 @@ import { getBookingSiteUrl } from '@/lib/booking'
 import { site } from '@/lib/site'
 import { getProperties, type HostawayProperty } from '@/lib/hostaway'
 import { getPropertyHighlights } from '@/lib/propertyHighlights'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Mount Washington Vacation Rentals',
   description:
     'Browse our collection of vacation rentals on Mount Washington, Vancouver Island. Chalets and condos professionally cleaned and ready to welcome you.',
-}
+  path: '/stays',
+})
 
 type SearchParams = Promise<{
   bedrooms?: string

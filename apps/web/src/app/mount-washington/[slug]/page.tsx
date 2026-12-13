@@ -12,6 +12,7 @@ import { FadeIn } from '@/components/FadeIn'
 import { RootLayout } from '@/components/RootLayout'
 import { categoryMetadata, getAllGuides, getGuideBySlug } from '@/lib/content'
 import { formatDate } from '@/lib/formatDate'
+import { pageMetadata } from '@/lib/metadata'
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -81,10 +82,11 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     }
   }
 
-  return {
+  return pageMetadata({
     title: guide.title,
     description: guide.description,
-  }
+    path: `/mount-washington/${params.slug}`,
+  })
 }
 
 export default async function GuidePage(props: Props) {

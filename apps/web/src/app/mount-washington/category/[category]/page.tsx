@@ -18,6 +18,7 @@ import {
   type GuideCategory,
 } from '@/lib/content'
 import { formatDate } from '@/lib/formatDate'
+import { pageMetadata } from '@/lib/metadata'
 
 type Props = {
   params: Promise<{ category: string }>
@@ -41,10 +42,11 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     }
   }
 
-  return {
+  return pageMetadata({
     title: meta.title,
     description: meta.description,
-  }
+    path: `/mount-washington/category/${category}`,
+  })
 }
 
 export default async function CategoryPage(props: Props) {

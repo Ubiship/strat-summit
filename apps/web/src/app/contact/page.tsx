@@ -9,6 +9,7 @@ import { Kicker } from '@/components/Kicker'
 import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
 function ContactDetails() {
   return (
@@ -60,10 +61,11 @@ function ContactDetails() {
   )
 }
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Contact',
   description: `Contact ${site.shortName} about vacation rentals, property management, cleaning, or renovations.`,
-}
+  path: '/contact',
+})
 
 export default function Contact() {
   return (

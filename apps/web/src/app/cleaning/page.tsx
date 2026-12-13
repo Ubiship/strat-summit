@@ -11,12 +11,14 @@ import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { SectionHead } from '@/components/SectionHead'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Cleaning Services',
   description:
     'Vacation rental turnovers, private-use home cleaning, deep cleaning and linen service for Mount Washington homes.',
-}
+  path: '/cleaning',
+})
 
 type IconProps = { className?: string }
 

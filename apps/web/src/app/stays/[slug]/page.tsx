@@ -19,6 +19,7 @@ import { getProperty, getReviews } from '@/lib/hostaway'
 import { getListingBookingUrl } from '@/lib/booking'
 import { getPropertyHighlights } from '@/lib/propertyHighlights'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
 type PageProps = {
   params: Promise<{ slug: string }>
@@ -44,15 +45,12 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     }
   }
 
-  return {
+  return pageMetadata({
     title: `${property.name} - Vacation Rental`,
     description: property.description.slice(0, 160),
-    openGraph: {
-      title: property.name,
-      description: property.description,
-      images: property.photos.length > 0 ? [property.photos[0].url] : [],
-    },
-  }
+    path: `/stays/${params.slug}`,
+    image: property.photos[0]?.url,
+  })
 }
 
 export default async function PropertyDetailPage(props: PageProps) {
