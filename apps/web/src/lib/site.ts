@@ -4,7 +4,10 @@ export const site = {
   tagline: 'Reliable Cleaning and Renovation Specialists',
   description:
     'Vancouver Island property management, vacation rental cleaning, caretaking, and renovation services.',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://strathconasummit.com',
+  // The live domain, used for link previews and canonical URLs. Not read from
+  // NEXT_PUBLIC_SITE_URL: that still pointed at the old strathconasummitsolutions.com,
+  // so Facebook, iMessage and others kept showing that domain's cached preview.
+  url: 'https://www.strathconasummit.com',
   contactEmail: 'hello@strathconasummit.com',
   phone: '778-762-3035',
   phoneHref: 'tel:+17787623035',
@@ -15,6 +18,8 @@ export const site = {
     mark: '/logo-mark.png',
     full: '/STRAT.LOGO.png',
   },
+  // 1200x630 link-preview card (under 300 KB so WhatsApp shows it)
+  ogImage: '/og-image.jpg',
   images: {
     hero: '/HeroImage.jpg',
     homepage: '/Strat summit images/Homepage 1.jpg',
