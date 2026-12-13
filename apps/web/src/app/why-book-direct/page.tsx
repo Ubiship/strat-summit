@@ -20,12 +20,14 @@ import iconLocalSupport from '@/images/icons/icon-local-support.png'
 import iconSecurePayment from '@/images/icons/icon-secure-payment.png'
 import iconVerifiedProperties from '@/images/icons/icon-verified-properties.png'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Why Book Direct',
   description:
     'Book directly with Strathcona Summit for best rates guaranteed, direct communication with local hosts, and a clear 30-day cancellation policy.',
-}
+  path: '/why-book-direct',
+})
 
 const benefits = [
   {

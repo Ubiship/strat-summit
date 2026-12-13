@@ -9,12 +9,14 @@ import { NumberBadge } from '@/components/NumberBadge'
 import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Renovations on Mount Washington',
   description:
     'Thoughtful renovation updates for your Mount Washington home. Joel takes on a limited number of projects, planned for spring through fall.',
-}
+  path: '/renovations',
+})
 
 const steps = [
   {

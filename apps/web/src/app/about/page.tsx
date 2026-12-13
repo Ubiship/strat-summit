@@ -11,12 +11,14 @@ import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { SectionHead } from '@/components/SectionHead'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'About Us',
   description:
     'Meet Joel and Amanda, the people behind Strathcona Summit on Mount Washington.',
-}
+  path: '/about',
+})
 
 const founders = [
   {

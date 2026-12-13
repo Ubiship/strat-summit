@@ -12,12 +12,14 @@ import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { SectionHead } from '@/components/SectionHead'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Explore Mount Washington',
   description:
     'Plan your mountain getaway with our local guide to seasonal adventures, places to eat, and helpful tips for your visit.',
-}
+  path: '/mount-washington',
+})
 
 function IconWinter({ className }: { className?: string }) {
   return (

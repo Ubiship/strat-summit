@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     template: `%s - ${site.shortName}`,
-    default: `${site.shortName} - Property Management & Renovations`,
+    default: `${site.shortName} - Mount Washington Vacation Rentals`,
   },
   description: site.description,
   icons: {
@@ -30,17 +30,17 @@ export const metadata: Metadata = {
     apple: site.logos.icon,
   },
   openGraph: {
-    title: site.name,
+    title: site.shortName,
     description: site.description,
     url: site.url,
     siteName: site.shortName,
-    images: [{ url: site.ogImage, width: 1200, height: 630, alt: site.name }],
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: site.shortName }],
     locale: 'en_CA',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: site.name,
+    title: site.shortName,
     description: site.description,
     images: [site.ogImage],
   },

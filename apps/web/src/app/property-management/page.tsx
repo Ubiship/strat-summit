@@ -11,12 +11,14 @@ import { PageHero } from '@/components/PageHero'
 import { RootLayout } from '@/components/RootLayout'
 import { SansAmpersand } from '@/components/SansAmpersand'
 import { site } from '@/lib/site'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Mount Washington Property Management',
   description:
     'Full-service short-term rental management for Mount Washington vacation homes. Bookings, guests, and everyday care from a local team.',
-}
+  path: '/property-management',
+})
 
 function IconRevenue({ className }: { className?: string }) {
   return (

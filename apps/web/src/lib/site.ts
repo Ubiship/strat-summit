@@ -3,7 +3,7 @@ export const site = {
   shortName: 'Strathcona Summit',
   tagline: 'Reliable Cleaning and Renovation Specialists',
   description:
-    'Vancouver Island property management, vacation rental cleaning, caretaking, and renovation services.',
+    'Mount Washington vacation rentals, property management, cleaning and renovations from a local Vancouver Island team.',
   // The live domain, used for link previews and canonical URLs. Not read from
   // NEXT_PUBLIC_SITE_URL: that still pointed at the old strathconasummitsolutions.com,
   // so Facebook, iMessage and others kept showing that domain's cached preview.
