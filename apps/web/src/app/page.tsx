@@ -12,10 +12,10 @@ import { RootLayout } from '@/components/RootLayout'
 import { WhyBookDirect } from '@/components/WhyBookDirect'
 import { site } from '@/lib/site'
 
-// Link-preview text matches the hero (components/HeroWithSearch)
+// Link-preview description matches the hero (components/HeroWithSearch); title is the brand name
 const description =
   'Discover Mount Washington chalets and condos, thoughtfully prepared and hosted by a local team who know and love the mountain.'
-const previewTitle = 'Stay close to adventure. Settle into comfort.'
+const previewTitle = `${site.shortName} - Mount Washington Vacation Rentals`
 
 export const metadata: Metadata = {
   description,
